@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://huggingface.co/ArkAiLab-Adl/nexora-vector-v0.1/resolve/main/assets/nexora-vector.png" alt="Nexora-Vector" width="400"/>
+  <img src="https://huggingface.co/ArkAiLab-Adl/nexora-vector-v0.1/resolve/main/assets/nexora-vector.png" alt="Nexora-Vector"/>
 </p>
 
 <h1 align="center">Nexora-Vector-v0.1</h1>
